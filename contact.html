@@ -1,69 +1,200 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="af">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Us - GOPIY Blog</title>
-    <meta name="description" content="Get in touch with the GOPIY Blog team. We welcome your feedback, questions, and suggestions about our free online games.">
-    <link rel="stylesheet" href="styles.css">
+    <meta name="description" content="Kontak DealWysig vir vrae, voorstelle, of terugvoer oor supermark aanbiedinge. Ons is hier om jou te help spaar.">
+    <meta name="keywords" content="contact dealwysig, customer support, feedback, suggestions">
+    <title>Kontak Ons - DealWysig Blog</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <header class="site-header">
         <div class="container">
-            <div class="logo">GOPIY Blog</div>
-            <nav class="main-nav">
-                <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="games.html">Games</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="contact.html" class="active">Contact</a></li>
-                </ul>
-            </nav>
+            <div class="header-content">
+                <h1 class="site-logo">DealWysig Blog</h1>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="index.html">Tuis</a></li>
+                        <li><a href="offers.html">Aanbiedinge</a></li>
+                        <li><a href="about.html">Oor Ons</a></li>
+                        <li><a href="contact.html" class="active">Kontak</a></li>
+                    </ul>
+                </nav>
+            </div>
         </div>
     </header>
 
-    <div class="container page-wrapper">
-        <main class="main-content">
-            <section>
-                <h1>Contact Us</h1>
-                <p>We'd love to hear from you! Whether you have a question, feedback, or a game suggestion, feel free to reach out. For support with specific <strong><a href="https://gopiy.com/">free online games</a></strong>, please check the help section on the game page itself.</p>
-                
-                <h2>General Inquiries</h2>
-                <p>For general questions about the GOPIY Blog or our content, please email us at:</p>
-                <p class="contact-email">contact@gopiy.com</p>
-
-                <h2>Business & Partnerships</h2>
-                <p>If you are a developer or company interested in partnership opportunities, please contact our business team at:</p>
-                <p class="contact-email">partners@gopiy.com</p>
-
-                <h2>Stay Connected</h2>
-                <p>Follow the latest game releases and news from our partner site: <a href="https://sites.google.com/view/my-supermarkets/accueil">My Supermarkets</a>.</p>
-                 <p>And don't forget to visit the main <a href="https://gopiy.com/blog">GOPIY blog</a> for more exciting content!</p>
-            </section>
-        </main>
-
-        <aside class="sidebar">
-            <div class="widget">
-                <h4 class="widget-title">Featured Articles</h4>
-                <ul>
-                    <li><a href="article-arcade.html">The Timeless Thrill of Arcade Games</a></li>
-                    <li><a href="article-action.html">Top Action Games to Get Your Adrenaline Pumping</a></li>
-                    <li><a href="article-puzzle.html">Sharpen Your Mind with Puzzle Games</a></li>
-                </ul>
+    <main class="main-content">
+        <div class="container">
+            <div class="page-header">
+                <h1>Kontak Ons</h1>
+                <p class="page-subtitle">Ons wil graag van jou hoor!</p>
             </div>
-            <div class="widget">
-                <h4 class="widget-title">Why GOPIY?</h4>
-                <p>Discover the best <strong>free online games</strong> updated regularly on <a href="https://gopiy.com/">GOPIY.com</a>. No downloads, just instant play on any device. Safe, secure, and endless fun!</p>
+
+            <div class="content-grid">
+                <div class="primary-content">
+                    <section class="contact-intro">
+                        <p>Het jy 'n vraag oor ons diens? Wil jy 'n spesifieke supermark se aanbiedinge sien? Of het jy net 'n voorstel om ons platform te verbeter? Ons is hier om te help! Vul die vorm hieronder in en ons sal so gou as moontlik by jou uitkom.</p>
+                    </section>
+
+                    <section class="contact-form-section">
+                        <h2>Stuur Ons 'n Boodskap</h2>
+                        <form class="contact-form" action="#" method="post">
+                            <div class="form-group">
+                                <label for="name">Jou Naam *</label>
+                                <input type="text" id="name" name="name" required placeholder="Voer jou naam in">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">E-pos Adres *</label>
+                                <input type="email" id="email" name="email" required placeholder="jou@email.com">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject">Onderwerp *</label>
+                                <select id="subject" name="subject" required>
+                                    <option value="">Kies 'n onderwerp</option>
+                                    <option value="general">Algemene Navraag</option>
+                                    <option value="suggestion">Voorstel</option>
+                                    <option value="feedback">Terugvoer</option>
+                                    <option value="technical">Tegniese Probleem</option>
+                                    <option value="partnership">Vennootskap Navraag</option>
+                                    <option value="other">Ander</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Jou Boodskap *</label>
+                                <textarea id="message" name="message" rows="6" required placeholder="Vertel ons hoe ons kan help..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn-primary">Stuur Boodskap</button>
+                        </form>
+                    </section>
+
+                    <section class="contact-info-section">
+                        <h2>Ander Maniere om Ons te Bereik</h2>
+                        <div class="contact-methods">
+                            <div class="contact-method">
+                                <h3>📧 E-pos</h3>
+                                <p>Stuur vir ons 'n e-pos by:</p>
+                                <p><strong>info@dealwysig.co.za</strong></p>
+                            </div>
+
+                            <div class="contact-method">
+                                <h3>🌐 Sosiale Media</h3>
+                                <p>Volg ons vir die nuutste opdaterings:</p>
+                                <p>Facebook | Twitter | Instagram</p>
+                            </div>
+
+                            <div class="contact-method">
+                                <h3>⏰ Responstyd</h3>
+                                <p>Ons streef daarna om binne 24-48 uur te reageer op alle navrae.</p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="faq-section">
+                        <h2>Gereelde Vrae</h2>
+                        <div class="faq-item">
+                            <h4>Hoe gereeld word die aanbiedinge opgedateer?</h4>
+                            <p>Ons werk elke week daaraan om al die nuutste aanbiedinge van <a href="https://risij.co.za/category/checkers-specials/">Checkers</a>, <a href="https://risij.co.za/category/shoprite-specials-this-week/">Shoprite</a>, <a href="https://risij.co.za/category/pick-n-pay-weekly-specials/">Pick n Pay</a>, en ander supermarkte op te dateer sodra hulle beskikbaar is.</p>
+                        </div>
+
+                        <div class="faq-item">
+                            <h4>Is die diens gratis?</h4>
+                            <p>Ja! DealWysig is heeltemal gratis om te gebruik. Ons doel is om almal te help om geld te spaar op hul weeklikse inkopies.</p>
+                        </div>
+
+                        <div class="faq-item">
+                            <h4>Kan ek 'n spesifieke winkel se aanbiedinge aanvra?</h4>
+                            <p>Absoluut! As daar 'n spesifieke winkel is wat jy wil sien, laat weet ons deur die kontakvorm hierbo te gebruik. Ons probeer altyd om ons dekking uit te brei.</p>
+                        </div>
+
+                        <div class="faq-item">
+                            <h4>Hoe akkuraat is die prys inligting?</h4>
+                            <p>Ons doen ons bes om akkurate inligting te verskaf, maar pryse kan wissel tussen winkels en areas. Ons beveel aan om altyd die finale pryse by jou plaaslike winkel te bevestig.</p>
+                        </div>
+
+                        <div class="faq-item">
+                            <h4>Kan ek bydra tot die platform?</h4>
+                            <p>Ons waardeer gemeenskapsbydraes! As jy 'n aanbieding sien wat ons gemis het, of as jy wenke het om te deel, kontak ons gerus.</p>
+                        </div>
+                    </section>
+                </div>
+
+                <aside class="sidebar">
+                    <div class="widget">
+                        <h3>Vinnige Skakels</h3>
+                        <ul class="quick-links">
+                            <li><a href="offers.html">Bekyk Alle Aanbiedinge</a></li>
+                            <li><a href="about.html">Leer Meer Oor Ons</a></li>
+                            <li><a href="index.html">Terug na Tuis</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="widget promo-widget">
+                        <h3>Besoek Ons Vennoot</h3>
+                        <p>Vir volledige katalogusse en nog meer aanbiedinge, besoek <a href="https://risij.co.za/" target="_blank" rel="noopener">risij.co.za</a></p>
+                    </div>
+
+                    <div class="widget">
+                        <h3>Gewilde Kategorieë</h3>
+                        <ul class="category-list">
+                            <li><a href="category-checkers.html">Checkers Specials</a></li>
+                            <li><a href="category-shoprite.html">Shoprite Specials</a></li>
+                            <li><a href="category-pick-n-pay.html">Pick n Pay Specials</a></li>
+                            <li><a href="category-woolworths.html">Woolworths Specials</a></li>
+                            <li><a href="category-spar.html">Spar Specials</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="widget">
+                        <h3>Inkopies Wenke</h3>
+                        <p>Teken in vir ons nuusbrief om weeklikse inkopies wenke en eksklusiewe aanbiedinge te ontvang!</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Jou e-pos" required>
+                            <button type="submit" class="btn-secondary">Teken In</button>
+                        </form>
+                    </div>
+                </aside>
             </div>
-        </aside>
-    </div>
+        </div>
+    </main>
 
     <footer class="site-footer">
         <div class="container">
-            <p>&copy; 2024 GOPIY – All rights reserved</p>
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>DealWysig</h4>
+                    <p>Jou betroubare gids vir supermark aanbiedinge in Suid-Afrika.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Vinnige Skakels</h4>
+                    <ul>
+                        <li><a href="index.html">Tuis</a></li>
+                        <li><a href="offers.html">Aanbiedinge</a></li>
+                        <li><a href="about.html">Oor Ons</a></li>
+                        <li><a href="contact.html">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Kategorieë</h4>
+                    <ul>
+                        <li><a href="category-checkers.html">Checkers</a></li>
+                        <li><a href="category-shoprite.html">Shoprite</a></li>
+                        <li><a href="category-pick-n-pay.html">Pick n Pay</a></li>
+                        <li><a href="category-woolworths.html">Woolworths</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 DealWysig – Alle regte voorbehou</p>
+            </div>
         </div>
     </footer>
 </body>
